@@ -1,6 +1,7 @@
 ### Fiqar Ainsyah Akbar
 
 Software Engineer.
+
 Fokus pada pengembangan aplikasi web, sistem informasi, dan rekayasa perangkat lunak.
 
 ---
