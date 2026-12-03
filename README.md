@@ -1,6 +1,6 @@
 ### Fiqar Ainsyah Akbar
 
-Software Engineer di **Synves** — Jakarta, Indonesia.  
+Software Engineer.
 Fokus pada pengembangan aplikasi web, sistem informasi, dan rekayasa perangkat lunak.
 
 ---
